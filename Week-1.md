@@ -22,13 +22,13 @@
 2. Reload the firewall 'firewall-cmd --reload
 3. Check the firewall to see the changes 'firewall-cmd --list-all
 4. On log01 edit the /etc/rsyslog.conf file and uncomment some lines as shown below and then restart the service.
-> # Provides UDP syslog reception
-> $ModLoad imudp
-> $UDPServerRun 514
+* # Provides UDP syslog reception
+* $ModLoad imudp
+* $UDPServerRun 514
 
-> # Provides TCP syslog reception
-> ModLoad imtcp
-> InputTCPServerRun 514
+* # Provides TCP syslog reception
+* ModLoad imtcp
+* InputTCPServerRun 514
 5. On Web01, create the file /etc/rsyslog.d/sec350.conf with the following line and then restart rsyslog
 > user.notice @172.16.50.5
 6. On log01 tail -f /var/log/messages
