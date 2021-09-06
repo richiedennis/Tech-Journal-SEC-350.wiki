@@ -3,9 +3,9 @@
 1. Run command:
 2. hostnamectl set-hostname [hostname]
 * Creating sudo users in Linux
-Run commands:
-adduser [name]
-usermod -aG sudo [name]
+1. Run commands:
+2. adduser [name]
+3. usermod -aG sudo [name]
 * Assigning static IPs in Linux
 -Click on the Internet icon in the top right corner
 -Select 'Wired Connection 1' and then click the cog symbol for the settings
