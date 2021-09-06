@@ -1,8 +1,17 @@
 ## Linux
 * Setting hostnames in Linux
+Run command:
+hostnamectl set-hostname [hostname]
 * Creating sudo users in Linux
+Run commands:
+adduser [name]
+usermod -aG sudo [name]
 * Assigning static IPs in Linux
+-Click on the Internet icon in the top right corner
+-Select 'Wired Connection 1' and then click the cog symbol for the settings
+-Click on the IPv4 tab and then enter IP information manually.
 * Updating firewall in Linux
+
 * Setting up httpd/Apache
 * Setting up rsyslog
 ## VYOS
