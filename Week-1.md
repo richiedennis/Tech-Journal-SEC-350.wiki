@@ -1,7 +1,7 @@
 ## Linux
 * Setting hostnames in Linux
-Run command:
-hostnamectl set-hostname [hostname]
+1. Run command:
+2. hostnamectl set-hostname [hostname]
 * Creating sudo users in Linux
 Run commands:
 adduser [name]
