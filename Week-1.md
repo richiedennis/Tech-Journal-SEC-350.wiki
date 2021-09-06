@@ -11,7 +11,9 @@
 2. Select 'Wired Connection 1' and then click the cog symbol for the settings
 3. Click on the IPv4 tab and then enter IP information manually.
 * Updating firewall in Linux
-
+1. Allow ports through the firewall permanently with the following command 'firewall-cmd --zone=public --add-port=[port/protocol] --permanent
+2. Reload the firewall 'firewall-cmd --reload
+3. Check the firewall to see the changes 'firewall-cmd --list-all
 * Setting up httpd/Apache
 1. Install, enable, and start httpd: https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
 2. Go to the road warrior box and go into the wired connection settings
@@ -42,4 +44,15 @@
 5. Commit
 6. Save
 * NAT
+1. configure
+2. set nat source rule 10 description "Description
+3. set nat source rule 10 outbound-interface [interface]
+4. set nat source rule 10 source address [address/mask]
+5. set nat source rule 10 translation address masquerade
+6. commit
+7. save
 * DNS Forwarding
+1. set service dns forwarding listen-address [address]
+2. set service dns forwarding allow-from [address/mask]
+3. commit
+4. save
