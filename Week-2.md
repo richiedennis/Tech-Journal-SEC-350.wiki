@@ -11,6 +11,9 @@
 * Install and start splunk:
 
 `rpm -ivh splunk-8.0.5.rpm`
+
 `cd /opt/splunk/bin`
+
 `./spunk start --accept-license`
+
 `./splunk enable boot-start`
