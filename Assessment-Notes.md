@@ -16,7 +16,10 @@
 * Proxies
 1. Def: A server (computer system / application) that acts as an intermediary for requests from clients seeking resources from other servers. A client connects to the proxy server, requesting some service, such as a file, connection, web page, or other resource available from a different server and the proxy server evaluates the request as a way to simplify and control its complexity.
 2. They could be divided into two categories:Network based: Forward proxy, Reverse proxy. Application based: Anonymizer: TOR, i2P, BurpSuite, etc
-* including general squid configuration
+3. Distribute traffic load: Round robin, Least Connections, Least Bandwidth, Connection Source. Reverse proxy could also provide that solution
+4. A transparent proxy (aka in-line proxy) is a server that sits between your computer and the Internet and redirects your requests and responses without modifying them.Traffic is redirected into a proxy at the network layer, without any client configuration being required. Ideal for situations where you can’t change client behavior
+5. A proxy server that does modify your requests and responses is defined as a non-transparent proxy.
+6. Squid: https://docs.google.com/document/d/1vz7HkTa0OetnZjSq04U3YapweHjuOQAFrd5Sg-shL8A/edit
 * Enterprise DNS
 * Enterprise PKI
 * Understanding the files: ca cert, private keys, csr's, client certs
