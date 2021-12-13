@@ -3,6 +3,7 @@
 2. Important to collect only those logs you have a need for as opposed to debug logging for everything (*.* in a syslog sense).
 3. Some logging vendors charge by volume
 4. Log Management Tasks: Log reduction scheme, Log Normalization
+5. Quiz 2: https://champlain.instructure.com/courses/1706786/quizzes/5934521?module_item_id=83127211
 * rsyslog server
 * rsyslog client
 * Network segmentation
