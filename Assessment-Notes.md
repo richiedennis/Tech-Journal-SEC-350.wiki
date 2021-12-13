@@ -9,10 +9,13 @@
 2. Isolate Management from LAN/Production - Traffic that violates this policy becomes very visible & becomes an exception, rather than noise in non-segmented network
 3. Methods: Physical separate management network, Option 1: Dual homing managed hosts, Option 2: Route management traffic from MGMT->PROD through a firewall. VLANS, Proprietary, Windows Server and Network Isolation (IPSec based)
 * Network Firewalls
-
-* VYOS specifics on zones, firewalls, and rules
-* VYOS logging/troubleshooting
+1. fw01 has 3 interfaces:  LAN, WAN and DMZ
+2. fw-mgmt has two interfaces:  LAN and MGMT
+3. Traffic from Zone A → B gets its own firewall definition, Traffic from Zone B → A also gets its own independent firewall definition
+4. Try an operation you wish to work, and monitor the firewall logs (/var/log/messages) to find out exactly which firewall needs to be adjusted.
 * Proxies
+1. Def: A server (computer system / application) that acts as an intermediary for requests from clients seeking resources from other servers. A client connects to the proxy server, requesting some service, such as a file, connection, web page, or other resource available from a different server and the proxy server evaluates the request as a way to simplify and control its complexity.
+2. They could be divided into two categories:Network based: Forward proxy, Reverse proxy. Application based: Anonymizer: TOR, i2P, BurpSuite, etc
 * including general squid configuration
 * Enterprise DNS
 * Enterprise PKI
