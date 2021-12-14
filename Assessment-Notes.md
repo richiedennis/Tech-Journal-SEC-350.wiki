@@ -20,10 +20,24 @@
 4. A transparent proxy (aka in-line proxy) is a server that sits between your computer and the Internet and redirects your requests and responses without modifying them.Traffic is redirected into a proxy at the network layer, without any client configuration being required. Ideal for situations where you can’t change client behavior
 5. A proxy server that does modify your requests and responses is defined as a non-transparent proxy.
 6. Squid: https://docs.google.com/document/d/1vz7HkTa0OetnZjSq04U3YapweHjuOQAFrd5Sg-shL8A/edit
-* Enterprise DNS
 * Enterprise PKI
-* Understanding the files: ca cert, private keys, csr's, client certs
+1. Certificate Authorities (CAs) require an extremely high level of security controls, oversight and planning.  
+2. What is a CA? Binds a public key to an identity (person, server) with a certificate CA, RA, VA
 * AppLocker
+1. Introduced in Windows 7 and Server 2008 R2. Allows you to Whitelist and/or Blacklist what applications could user(s) and group(s) run based on unique file identities
+2. Application Whitelisting: A proactive technique where only a limited number of programs are allowed to run, while all other programs are blocked from running by default...
+3. Does not provide protection against files already opened in memory for non-execute. Not suitable for businesses where application installation is not centralized and goes through an approval process
 * VPN
+1. Extend your intranet across the Internet. Can encapsulate the entire packet, or just the data/payload. Uses: Corporate email, Authentication, Web, Distributed File Systems and Shares, Network Resources
+2. Use Cases: Site-to-Site, Host-to-Host, Remote Access
+3. Site-to-Site: Geographically separated organization. Establish a long term connection that makes site-to-site connectivity transparent to end users
+4. VPN Types: IPSEC based VPNs, SSL Based VPNs
+5. IPSec Authenticates and or encrypts each IP packet
 * Zeek
+1. Bro is a passive, open-source network traffic analyzer. It is primarily a security monitor that inspects all traffic on a link in depth for signs of suspicious activity.
+2. Uses: NSM, Intrusion Detection, Network Investigations, Developing Solutions, Research
+3. By default, when Zeek sees network traffic using an application protocol it knows about, it will log the details of those transactions to a file with a .log extension
+4. Treats the actions taken by a protocol as a series of events, for which you can register event handlers written in Zeek code
 * Snort
+1. An intrusion detection system (IDS) analyzes traﬃc patterns and reacts to anomalous patterns by sending out alerts. Note that an IDS is inherently reactive; the attack has already begun when the IDS alerts.
+2. snort: https://docs.google.com/presentation/d/1zIziUcROx6oaCCRWOOtcSjHDsW6JPFs3mW44rBQKPWM/edit
